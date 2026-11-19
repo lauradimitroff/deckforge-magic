@@ -20,6 +20,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="page">{children}</main>
         <footer className="site-footer">
           <p>Images et données des cartes : Scryfall. Magic: The Gathering est une marque de Wizards of the Coast.</p>
+          <p>Fait avec Next.js, React et Drizzle · Base de données Neon · Hébergé sur Vercel</p>
           <nav aria-label="Informations">
             <Link href="/mentions-legales">Mentions légales</Link>
             <span aria-hidden="true">·</span>
