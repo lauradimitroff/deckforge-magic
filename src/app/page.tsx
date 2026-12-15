@@ -85,23 +85,15 @@ export default function WelcomePage() {
           ))}
         </div>
       </section>
-
-      <section className={`${styles.section} ${styles.closing}`}>
-        <h2 className="display">Prêt à comparer ?</h2>
-        <p>Gratuit. Un compte pour sauvegarder tes decks, ou un essai immédiat sans inscription.</p>
-        <Suspense fallback={<div className={styles.ctaPlaceholder} />}>
-          <HeroActions centered />
-        </Suspense>
-      </section>
     </div>
   );
 }
 
 /** Boutons d'action : différents selon qu'on est connecté ou non. */
-async function HeroActions({ centered }: { centered?: boolean }) {
+async function HeroActions() {
   const user = await getUser();
   return (
-    <div className={`${styles.ctas} ${centered ? styles.centered : ""}`}>
+    <div className={styles.ctas}>
       {user ? (
         <>
           <Link href="/decks" className={styles.primary}>
@@ -113,15 +105,9 @@ async function HeroActions({ centered }: { centered?: boolean }) {
         </>
       ) : (
         <>
-          <Link href="/auth/sign-up" className={styles.primary}>
-            Créer un compte gratuit
+          <Link href="/comparer" className={styles.primary}>
+            Comparer mes decks
           </Link>
-          <Link href="/comparer" className={styles.secondary}>
-            Essayer sans compte
-          </Link>
-          <span className={styles.signin}>
-            Déjà inscrit ? <Link href="/auth/sign-in">Se connecter</Link>
-          </span>
         </>
       )}
     </div>

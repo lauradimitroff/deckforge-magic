@@ -55,7 +55,7 @@ src/
 ├─ app/                     Pages Next.js
 │  ├─ page.tsx              Page d'accueil
 │  ├─ comparer/             Comparaison rapide (sans compte)
-│  ├─ auth/                 Connexion, inscription
+│  ├─ auth/                 Connexion
 │  ├─ decks/                Mes decks, détail d'un deck, comparaison de deux versions
 │  │  └─ actions.ts         Actions serveur (créer, ajouter une version, enregistrer…)
 │  ├─ souhaits/             Ma liste de souhaits, et la page publique d'une liste partagée
@@ -65,7 +65,7 @@ src/
 │  ├─ cards/                Éléments de carte : image, tuile, ligne, bouton ➜/✖
 │  ├─ decks/                Formulaires et éléments des pages « Mes decks »
 │  ├─ wishlist/             Ajout de cartes, grille de la liste, encadré de partage
-│  ├─ auth/                 Formulaire de connexion / inscription
+│  ├─ auth/                 Formulaire de connexion
 │  └─ layout/               En-tête du site
 ├─ db/                      Base de données (Drizzle) : schéma, connexion, lectures
 ├─ hooks/                   État côté navigateur, chargement Scryfall, préférences d'affichage

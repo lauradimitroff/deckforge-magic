@@ -41,9 +41,6 @@
   gap: 12px;
   flex-wrap: wrap;
 }
-.centered {
-  justify-content: center;
-}
 .primary,
 .secondary {
   display: inline-block;
@@ -69,14 +66,6 @@
 .primary:hover,
 .secondary:hover {
   transform: translateY(-1px);
-}
-.signin {
-  font-size: 14px;
-  color: var(--muted);
-  flex-basis: 100%;
-}
-.centered .signin {
-  text-align: center;
 }
 .ctaPlaceholder {
   height: 48px;
@@ -242,22 +231,6 @@
   color: var(--gold);
   background: color-mix(in srgb, var(--gold) 12%, var(--panel));
   border: 1px solid var(--line);
-}
-
-.closing {
-  text-align: center;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  padding: 40px 20px;
-  box-shadow: var(--shadow);
-}
-.closing h2 {
-  margin-bottom: 8px;
-}
-.closing p {
-  color: var(--muted);
-  margin: 0 0 22px;
 }
 
 @media (max-width: 860px) {
